@@ -1,0 +1,7 @@
+# 白名單
+*
+!.gitignore
+!README.md
+!範例提示詞.md
+!人設/
+!人設/*.md
